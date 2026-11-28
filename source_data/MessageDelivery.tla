@@ -16,13 +16,13 @@ Init ==
     /\ deliveredSeqNo = -1
 
 Send ==
-    /\ sentSeqNo < 3   \* ОГРАНИЧЕНИЕ: не больше 3 сообщений
+    /\ sentSeqNo < 3   \* ГЋГѓГђГЂГЌГ€Г—Г…ГЌГ€Г…: Г­ГҐ ГЎГ®Г«ГјГёГҐ 3 Г±Г®Г®ГЎГ№ГҐГ­ГЁГ©
     /\ sent' = sent \cup {sentSeqNo}
     /\ sentSeqNo' = sentSeqNo + 1
     /\ UNCHANGED <<received, deliveredSeqNo>>
 
 Receive ==
-    \* Берем ровно ОДНО сообщение за раз, чтобы избежать комбинаторного взрыва
+    \* ГЃГҐГ°ГҐГ¬ Г°Г®ГўГ­Г® ГЋГ„ГЌГЋ Г±Г®Г®ГЎГ№ГҐГ­ГЁГҐ Г§Г  Г°Г Г§, Г·ГІГ®ГЎГ» ГЁГ§ГЎГҐГ¦Г ГІГј ГЄГ®Г¬ГЎГЁГ­Г ГІГ®Г°Г­Г®ГЈГ® ГўГ§Г°Г»ГўГ 
     /\ \E msg \in (sent \ received) : received' = received \cup {msg}
     /\ UNCHANGED <<sentSeqNo, sent, deliveredSeqNo>>
 
