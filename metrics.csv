@@ -1,0 +1,6 @@
+Задача,i_SANY,i_TLC,Distinct_States_gen,Distinct_States_gold,Total_States_gen,Total_States_gold,Max_Depth_gen,Max_Depth_gold,Property_GoldSpec
+22_deliver,1,2,26,26,81,81,9,9,pass
+1127_TCommit,1,2,34,34,94,94,7,7,pass
+19_MsgSetNew,1,1,256,256,2305,2305,11,11,pass
+88_ChannelTyped,,1,,,,,,,pass
+1148_MessagePassing,2,2,-,-,-,-,-,-,not_tested
