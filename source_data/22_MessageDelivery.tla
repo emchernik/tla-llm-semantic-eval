@@ -1,4 +1,4 @@
----------------------------- MODULE MessageDelivery ----------------------------
+---------------------------- MODULE 22_MessageDelivery ----------------------------
 EXTENDS Naturals, Integers
 
 VARIABLES
