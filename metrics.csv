@@ -4,4 +4,4 @@
 19_MsgSetNew,1,1,256,256,2305,2305,11,11,pass
 88_ChannelTyped,1,1,8,8,16,16,2,2,pass
 1148_MessagePassing,2,2,-,-,-,-,-,-,not_tested
-1350_Github1037,1,1,5,5,6,6,5,5,pass
+1350_Github1037,2,2,5,5,6,6,5,5,pass
